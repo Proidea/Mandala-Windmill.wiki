@@ -1,3 +1,4 @@
+![](https://www.pinterest.com/pin/434034482814732350/)
 # Mandala Windmill
 Mandala Windmill is drone battery recharger. 
 Use this model in context of forest monitor mapping and visual mapping of the data. 
